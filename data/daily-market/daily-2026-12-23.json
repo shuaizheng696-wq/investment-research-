@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-23",
+  "us": {
+    "fetched_at": "2026-12-23T04:56:27.882139",
+    "indices": {
+      "^GSPC": {
+        "name": "标普500",
+        "price": 7318.07,
+        "change": -31.090332,
+        "change_pct": -0.42304605,
+        "5d_change_pct": 4.93
+      },
+      "^IXIC": {
+        "name": "纳斯达克",
+        "price": 24745.98,
+        "change": -271.30273,
+        "change_pct": -1.0844612,
+        "5d_change_pct": 5.53
+      },
+      "^DJI": {
+        "name": "道琼斯",
+        "price": 49799.8,
+        "change": 225.19922,
+        "change_pct": 0.4542633,
+        "5d_change_pct": 3.93
+      }
+    },
+    "tickers": {
+      "AAPL": {
+        "name": "Apple Inc.",
+        "price": 341.54,
+        "change_pct": -0.137423,
+        "market_cap": 4963321774080,
+        "pe": 38.03341,
+        "forward_pe": 32.30322,
+        "52w_high": 360.83,
+        "52w_low": 243.42,
+        "volume": 32482204,
+        "avg_volume": 44434834,
+        "volume_ratio": 0.73
+      },
+      "NVDA": {
+        "name": "NVIDIA Corporation",
+        "price": 134.93,
+        "change_pct": -4.60266,
+        "market_cap": 3238319882240,
+        "pe": 15.1948185,
+        "forward_pe": 8.117344,
+        "52w_high": 243.37,
+        "52w_low": 118.25,
+        "volume": 203071043,
+        "avg_volume": 228436290,
+        "volume_ratio": 0.89
+      },
+      "MSFT": {
+        "name": "Microsoft Corporation",
+        "price": 458.91,
+        "change_pct": 0.0326955,
+        "market_cap": 3407954837504,
+        "pe": 23.951462,
+        "forward_pe": 18.941456,
+        "52w_high": 559.15,
+        "52w_low": 349.2,
+        "volume": 18166443,
+        "avg_volume": 26392214,
+        "volume_ratio": 0.69
+      },
+      "TSLA": {
+        "name": "Tesla, Inc.",
+        "price": 392.16,
+        "change_pct": 0.158348,
+        "market_cap": 1550113570816,
+        "pe": 412.80002,
+        "forward_pe": 182.03932,
+        "52w_high": 491.97,
+        "52w_low": 297.38,
+        "volume": 18297834,
+        "avg_volume": 36484080,
+        "volume_ratio": 0.5
+      },
+      "META": {
+        "name": "Meta Platforms, Inc.",
+        "price": 732.04,
+        "change_pct": 1.32182,
+        "market_cap": 1871270772736,
+        "pe": 24.975777,
+        "forward_pe": 20.587221,
+        "52w_high": 779.82,
+        "52w_low": 520.26,
+        "volume": 11948904,
+        "avg_volume": 19305400,
+        "volume_ratio": 0.62
+      },
+      "GOOGL": {
+        "name": "Alphabet Inc.",
+        "price": 289.92,
+        "change_pct": -0.0827096,
+        "market_cap": 3564276547584,
+        "pe": 14.998448,
+        "forward_pe": 18.827944,
+        "52w_high": 408.61,
+        "52w_low": 259.0,
+        "volume": 21951654,
+        "avg_volume": 35064892,
+        "volume_ratio": 0.63
+      },
+      "AMZN": {
+        "name": "Amazon.com, Inc.",
+        "price": 272.83,
+        "change_pct": 1.19056,
+        "market_cap": 2950148390912,
+        "pe": 22.055779,
+        "forward_pe": 24.95849,
+        "52w_high": 287.2,
+        "52w_low": 196.0,
+        "volume": 39931937,
+        "avg_volume": 43851873,
+        "volume_ratio": 0.91
+      },
+      "AMD": {
+        "name": "Advanced Micro Devices, Inc.",
+        "price": 475.64,
+        "change_pct": -5.80267,
+        "market_cap": 787215417344,
+        "pe": 101.632484,
+        "forward_pe": 27.015562,
+        "52w_high": 658.52,
+        "52w_low": 188.22,
+        "volume": 24680402,
+        "avg_volume": 30074828,
+        "volume_ratio": 0.82
+      },
+      "INTC": {
+        "name": "Intel Corporation",
+        "price": 56.87,
+        "change_pct": -3.93581,
+        "market_cap": 302264025088,
+        "pe": null,
+        "forward_pe": 31.699934,
+        "52w_high": 142.35,
+        "52w_low": 34.95,
+        "volume": 86968741,
+        "avg_volume": 117764790,
+        "volume_ratio": 0.74
+      },
+      "NFLX": {
+        "name": "Netflix, Inc.",
+        "price": 63.2,
+        "change_pct": 0.206122,
+        "market_cap": 259519807488,
+        "pe": 18.213257,
+        "forward_pe": 16.815666,
+        "52w_high": 108.95,
+        "52w_low": 56.56,
+        "volume": 32200021,
+        "avg_volume": 41305134,
+        "volume_ratio": 0.78
+      }
+    }
+  },
+  "cn": {
+    "fetched_at": "2026-12-23T04:56:30.301163",
+    "indices": {
+      "sh000001": {
+        "name": "上证指数",
+        "error": "stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info(\"index_zh_daily_sina\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename"
+      },
+      "sz399001": {
+        "name": "深证成指",
+        "error": "stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info(\"index_zh_daily_sina\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename"
+      },
+      "sz399006": {
+        "name": "创业板指",
+        "error": "stock_zh_index_daily 已在 1.20.44 更名为 index_zh_daily_sina，请改用 ak.index_zh_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info(\"index_zh_daily_sina\") 查看。完整对照见 https://akshare.akfamily.xyz/changelog.html#changelog-rename"
+      }
+    }
+  },
+  "macro": {
+    "^VIX": {
+      "name": "VIX恐慌指数",
+      "value": 17.35,
+      "previous_close": 17.39
+    },
+    "^TNX": {
+      "name": "10年期美债收益率",
+      "value": 5.011,
+      "previous_close": 5.0099998
+    },
+    "DX-Y.NYB": {
+      "name": "美元指数",
+      "value": 106.294,
+      "previous_close": 106.109
+    }
+  }
+}
